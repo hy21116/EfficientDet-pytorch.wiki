@@ -15,4 +15,4 @@
 
 
 ## rebase란?
-
+![rebase_저화질](https://user-images.githubusercontent.com/13702048/125171793-08722b80-e1f1-11eb-89de-90a5fa40a7ae.gif)
